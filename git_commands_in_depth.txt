@@ -1,0 +1,72 @@
+# Git Commands and In-Depth Guide
+
+## Basic Git Commands
+
+- `git init` — Initialize a new Git repository
+- `git clone <repo-url>` — Clone a remote repository
+- `git status` — Show the working directory status
+- `git add <file>` — Add file(s) to the staging area
+- `git commit -m "message"` — Commit changes with a message
+- `git log` — Show commit logs
+- `git diff` — Show changes between commits, commit and working tree, etc.
+- `git branch` — List, create, or delete branches
+- `git checkout <branch>` — Switch branches or restore working tree files
+- `git merge <branch>` — Merge a branch into the current branch
+- `git pull` — Fetch and merge changes from the remote repository
+- `git push` — Push changes to the remote repository
+- `git remote -v` — Show remote connections
+- `git fetch` — Download objects and refs from another repository
+- `git reset` — Reset current HEAD to the specified state
+- `git rm <file>` — Remove files from the working tree and from the index
+- `git stash` — Stash the changes in a dirty working directory
+- `git tag` — Create, list, delete or verify a tag object
+
+## In-Depth Git Concepts
+
+### 1. Git Internals
+- Git stores data as snapshots (not differences) in a `.git` directory.
+- Objects: blob (file data), tree (directory), commit (snapshot), tag (reference).
+- HEAD: Current branch reference.
+
+### 2. Branching and Merging
+- Branches are lightweight pointers to commits.
+- Fast-forward vs. recursive merges.
+- Merge conflicts and how to resolve them.
+
+### 3. Rebase vs. Merge
+- `git rebase` moves or combines a sequence of commits to a new base commit.
+- Use rebase for a linear history, merge for preserving context.
+
+### 4. Staging Area (Index)
+- Files are added to the staging area before committing.
+- Allows you to craft commits with specific changes.
+
+### 5. Undoing Changes
+- `git checkout -- <file>` — Discard changes in working directory
+- `git reset --hard` — Reset working directory and index
+- `git revert <commit>` — Create a new commit that undoes the changes
+
+### 6. Remote Repositories
+- `git remote add <name> <url>` — Add a new remote
+- `git fetch <remote>` — Fetch changes from remote
+- `git pull <remote> <branch>` — Fetch and merge
+- `git push <remote> <branch>` — Push changes
+
+### 7. Tags and Releases
+- Lightweight and annotated tags
+- Useful for marking release points
+
+### 8. Git Hooks
+- Scripts that run on certain git events (pre-commit, pre-push, etc.)
+
+### 9. Submodules
+- Manage repositories inside other repositories
+
+### 10. Useful Advanced Commands
+- `git cherry-pick <commit>` — Apply the changes from a specific commit
+- `git bisect` — Binary search to find the commit that introduced a bug
+- `git reflog` — Show history of HEAD and branch references
+- `git blame <file>` — Show who changed what and when
+
+---
+This file provides a summary of essential and advanced Git commands and concepts for in-depth understanding and daily use.
